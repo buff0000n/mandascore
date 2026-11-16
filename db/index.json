@@ -92,6 +92,14 @@
 				, {"id": "3ha0XgMUWKc", "name": "White Wedding", "attr": ["Billy Idol"], "multi": 2, "date": "2018-07-10"}
 			]
 		},
+		"Billy Joel":{
+			"dbName":"ClassicRock",
+			"songs":[
+				{"id": "sDlC7309A3Y", "name": "A Matter Of Trust", "attr": ["Billy Joel"], "date": "2018-07-19"}
+				, {"id": "Trh-94OrzYw", "name": "The Stranger", "attr": ["Billy Joel"], "date": "2026-11-07"}
+				, {"id": "WVO37nDs_ws", "name": "We Didn't Start The Fire", "attr": ["Billy Joel"], "date": "2017-08-15"}
+			]
+		},
 		"Blue Oyster Cult":{
 			"dbName":"ClassicRock",
 			"songs":[
@@ -278,8 +286,6 @@
 				, {"id": "ypwPD94WHdw", "name": "Cruel Summer", "attr": ["Bananarama"], "date": "2019-08-27"}
 				, {"id": "KXks_MHkQcI", "name": "No Sleep Till Brooklyn", "attr": ["Beastie Boys"], "tags": ["Druk", "Perfect"], "date": "2017-08-19"}
 				, {"id": "byCXP71Ca3w", "name": "You Should Be Dancing", "attr": ["Bee Gees"], "tags": ["Perfect"], "date": "2023-12-21"}
-				, {"id": "sDlC7309A3Y", "name": "A Matter Of Trust", "attr": ["Billy Joel"], "date": "2018-07-19"}
-				, {"id": "WVO37nDs_ws", "name": "We Didn't Start The Fire", "attr": ["Billy Joel"], "date": "2017-08-15"}
 				, {"id": "lpkUDugAzO4", "name": "Hooked on a Feeling", "attr": ["Blue Swede"], "date": "2024-04-19"}
 				, {"id": "E3WMxWf5wbA", "name": "Daddy Cool", "attr": ["Boney M"], "tags": ["Sparse", "Perfect"], "date": "2017-10-08"}
 				, {"id": "BoHWO8iCZ7E", "name": "Rasputin", "attr": ["Boney M."], "date": "2017-07-14"}
@@ -1831,6 +1837,7 @@
 				, {"id": "ozjwvY9yeHw", "name": "To The Top", "attr": ["Twin Shadow"], "date": "2026-04-04"}
 				, {"id": "CE7hjFK_8lc", "name": "Undercover Martyn", "attr": ["Two Door Cinema Club"], "tags": ["Perfect"], "multi": 2, "date": "2021-11-13"}
 				, {"id": "-N3f4UCPG4o", "name": "What You Know", "attr": ["Two Door Cinema Club"], "tags": ["Perfect"], "multi": 2, "date": "2025-01-11"}
+				, {"id": "f-lX45ZBLbM", "name": "Keep The Wolves Away", "attr": ["Uncle Lucius"], "date": "2026-10-24"}
 				, {"id": "xLcKJSwNDh0", "name": "Let's Drink Bleach", "attr": ["Unknown Brain"], "date": "2022-03-12"}
 				, {"id": "cjQunJA1Qwk", "name": "The Celebration Song", "attr": ["Unwritten Law"], "tags": ["Perfect"], "date": "2019-02-19"}
 				, {"id": "WelP3040u1o", "name": "Rule The World", "attr": ["Valley Of The Wolves"], "tags": ["Druk"], "date": "2020-02-29"}
@@ -1976,6 +1983,7 @@
 				, {"id": "uxNKYm1PxQ4", "name": "Genesis", "attr": ["Grimes"], "date": "2021-08-24"}
 				, {"id": "ydmh2M7sOYE", "name": "Oblivion", "attr": ["Grimes"], "tags": ["Perfect", "Sparse"], "date": "2024-02-08"}
 				, {"id": "02gj_m_qta8", "name": "Rosa", "attr": ["Grimes"], "tags": ["Perfect"], "date": "2018-04-03"}
+				, {"id": "RtbhzTVEuXk", "name": "Shinigami Eyes", "attr": ["Grimes"], "tags": ["Perfect"], "multi": 2, "date": "2026-11-07"}
 				, {"id": "KBicT0bqHYk", "name": "We Appreciate Power", "attr": ["Grimes"], "tags": ["Epsilon"], "date": "2021-03-09"}
 				, {"id": "Ak34VMnFG40", "name": "Grimes", "attr": ["Kill V. Maim"], "tags": ["Perfect"], "multi": 2, "date": "2025-07-17"}
 			]
@@ -2205,6 +2213,7 @@
 				, {"id": "m30tCjDNANo", "name": "Upside Down", "attr": ["Diana Ross"], "multi": 2, "date": "2023-02-02"}
 				, {"id": "Xw4xpb8_B2Q", "name": "Ocean Drive", "attr": ["Duke Dumont"], "date": "2018-10-23"}
 				, {"id": "keE-An1R50U", "name": "AAA Powerline", "attr": ["Ecco2K"], "tags": ["Perfect"], "date": "2021-05-25"}
+				, {"id": "naUbtuo35k8", "name": "Lights", "attr": ["Ellie Goulding"], "date": "2026-11-07"}
 				, {"id": "fEC2Rj9cafE", "name": "Didn't Cha Know", "attr": ["Erykah Badu"], "date": "2024-03-23"}
 				, {"id": "AkEY9B1VZAA", "name": "Glamorous", "attr": ["Fergie ft. Ludacris"], "multi": 3, "date": "2023-10-05"}
 				, {"id": "QIl0ZAuAcNg", "name": "Sax", "attr": ["Fleur East"], "date": "2018-04-24"}
@@ -2268,6 +2277,7 @@
 				, {"id": "R4s-67bhqbk", "name": "DJ Got Us Fallin' In Love", "attr": ["Usher"], "tags": ["Perfect"], "multi": 2, "date": "2019-02-12"}
 				, {"id": "IrW2h3prjZk", "name": "Se Mig", "attr": ["Veronica Maggio"], "tags": ["Perfect"], "date": "2022-04-02"}
 				, {"id": "1cTHA9xEPdQ", "name": "I Wanna Dance With Somebody", "attr": ["Whitney Houston"], "multi": 2, "date": "2026-04-18"}
+				, {"id": "yBSjYvt8pkk", "name": "Blue Moon", "attr": ["Zara Larsson"], "tags": ["Perfect"], "date": "2026-11-07"}
 				, {"id": "RbybxN7TwQE", "name": "Let Me", "attr": ["Zayn"], "tags": ["Perfect"], "date": "2021-05-22"}
 			]
 		}
@@ -2438,6 +2448,7 @@
 			, {"id": "8UA76iwbEO8", "name": "Gimme Hope Jo'Anna", "attr": ["Eddy Grant"], "date": "2017-04-13"}
 			, {"id": "olKe5ullGaM", "name": "The Raft", "attr": ["Fat Freddy's Drop"], "date": "2021-03-23"}
 			, {"id": "i0lcSAfvnaY", "name": "Bad Boys", "attr": ["Inner Circle"], "tags": ["Perfect"], "date": "2023-11-16"}
+			, {"id": "pj6BJZwfmCA", "name": "Get Away", "attr": ["Katchafire"], "date": "2026-10-24"}
 			, {"id": "dDACdljzNLA", "name": "Chase The Devil", "attr": ["Max Romeo"], "date": "2017-05-10"}
 			, {"id": "o9-7m-oWMpY", "name": "No Lie", "attr": ["Sean Paul"], "date": "2017-07-13"}
 			, {"id": "4xXqBxNHPxw", "name": "Let's Get It On", "attr": ["Shabba Ranks"], "date": "2021-03-31"}
@@ -2788,6 +2799,7 @@
 				, {"id": "lFfsqJVGbVU", "name": "Let Me Fall", "attr": ["Kado"], "tags": ["Perfect"], "date": "2025-09-11"}
 				, {"id": "aHJT-TKsQ8I", "name": "Stefania", "attr": ["Kalush Orchestra"], "date": "2022-08-18"}
 				, {"id": "01VWLNsVGRI", "name": "I Know", "attr": ["Kanii"], "date": "2023-04-13"}
+				, {"id": "_H6DULS0d4M", "name": "Young Dumb & Broke", "attr": ["Khalid"], "tags": ["Perfect"], "multi": 4, "date": "2026-10-24"}
 				, {"id": "ZnKqTsHAgkc", "name": "Day 'N' Nite", "attr": ["Kid Cudi"], "date": "2019-08-24"}
 				, {"id": "7ueAzoHjqVo", "name": "Just What I Am", "attr": ["Kid Cudi"], "tags": ["Perfect"], "date": "2018-04-14"}
 				, {"id": "bBc6GoErZY4", "name": "So Done", "attr": ["Kid Laroi"], "tags": ["Perfect"], "date": "2021-01-16"}
@@ -3662,6 +3674,7 @@
 			"songs":[
 				{"id": "bX1RSN5v-cE", "name": "Luna", "attr": ["Abandoned & Galaxy Tones ft. DNAKM"], "tags": ["Perfect"], "date": "2021-11-13"}
 				, {"id": "-clkCYXrwgs", "name": "Why We Lose", "attr": ["Cartoon"], "date": "2017-07-15"}
+				, {"id": "neE4SpGrQuo", "name": "Worship", "attr": ["Diamond Eyes"], "date": "2026-10-24"}
 				, {"id": "uc5vP3lBMmM", "name": "My Heart", "attr": ["Different Heaven & EH!DE"], "tags": ["Perfect"], "date": "2018-07-15"}
 				, {"id": "yQjvy_6rRc4", "name": "Your Life", "attr": ["Different Heaven"], "date": "2018-07-19"}
 				, {"id": "VEzb-o8jtZI", "name": "Tropic Love", "attr": ["Diviners ft. Contacreast"], "tags": ["Perfect"], "date": "2021-05-25"}
@@ -3709,6 +3722,14 @@
 				, {"id": "gQS4nIpNZz4", "name": "Objection Theme", "attr": ["Phoenix Wright 2001"], "date": "2017-04-03"}
 				, {"id": "694u9qA_RME", "name": "Pursuit - Cornered", "attr": ["Phoenix Wright: Ace Attorney"], "tags": ["Sparse"], "date": "2017-04-27"}
 				, {"id": "Nzp1Nt_feL4", "name": "Objection!", "attr": ["The Great Ace Attorney"], "date": "2024-09-26"}
+			]
+		},
+		"Ace Combat series":{
+			"dbName":"Videogames",
+			"songs":[
+				{"id": "IRpNscnlRJ4", "name": "Nightmare", "attr": ["Ace Combat 8 Wings of Theve"], "tags": ["Perfect"], "date": "2026-11-07"}
+				, {"id": "NdhVdC3HfAM", "name": "Fire Youngman", "attr": ["Ace Combat"], "date": "2024-02-29"}
+				, {"id": "JMUrhbMX3G4", "name": "Alect Squadron, Armada, Operation X", "attr": ["Ace Combat X"], "date": "2017-12-16"}
 			]
 		},
 		"Arknights":{
@@ -3845,6 +3866,7 @@
 				, {"id": "Mlziieeewv0", "name": "Night City", "attr": ["Cyberpunk 2077", "REL & Artemis Delta"], "tags": ["Perfect"], "date": "2022-02-19"}
 				, {"id": "ZxqsOmCFxqg", "name": "Resist and Disorder", "attr": ["Cyberpunk 2077"], "multi": 2, "date": "2022-12-22"}
 				, {"id": "QIzUZIxtOeA", "name": "Who's Ready For Tomorrow", "attr": ["Cyberpunk 2077"], "date": "2022-09-29"}
+				, {"id": "bfXoKeOZ6bY", "name": "High Forever", "attr": ["Cyberpunk 2077: Edgerunners 2", "Petite Meller"], "tags": ["Perfect"], "date": "2026-11-07"}
 				, {"id": "i-S3okOI0VE", "name": "Let You Down", "attr": ["Cyberpunk 2077: Edgerunners ending"], "multi": 2, "date": "2023-07-09"}
 				, {"id": "JDTyjRMonv8", "name": "Hardest to Be", "attr": ["Cyberpunk 2077: Phantom Liberty"], "tags": ["Perfect"], "date": "2023-12-28"}
 				, {"id": "xgLXmDc0Ob4", "name": "Never Fade Away", "attr": ["Samurai", "Cyberpunk 2077"], "tags": ["Perfect"], "date": "2021-04-10"}
@@ -4699,8 +4721,6 @@
 					, {"id": "kHOQcfWEDhU", "name": "\u0411\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e\u0435 \u043b\u0435\u0442\u043e/Everlasting Summer main theme", "multi": 2, "date": "2018-02-13"}
 					, {"id": "YjVLb9N_tFg", "name": "Home (Not) Sweet Home", "attr": ["2064: Read Only Memories"], "date": "2019-07-18"}
 					, {"id": "NCbwt_2A5Jw", "name": "Let's Dance", "attr": ["3D Ultra Lionel Traintown Deluxe"], "tags": ["Filled"], "date": "2022-07-21"}
-					, {"id": "NdhVdC3HfAM", "name": "Fire Youngman", "attr": ["Ace Combat"], "date": "2024-02-29"}
-					, {"id": "JMUrhbMX3G4", "name": "Alect Squadron, Armada, Operation X", "attr": ["Ace Combat X"], "date": "2017-12-16"}
 					, {"id": "eySFs-dumFo", "name": "Sami's Theme", "attr": ["Advance Wars"], "date": "2017-07-07"}
 					, {"id": "FjuIxEj0btw", "name": "Outta My Way... It's Happy Hour!", "attr": ["Antonblast"], "date": "2025-02-20"}
 					, {"id": "CTOwHP99w3Y", "name": "Specter's Theme/Final Battle", "attr": ["Ape Escape"], "date": "2018-01-23"}
