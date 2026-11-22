@@ -787,6 +787,7 @@
 				, {"id": "Ak69qpayxWQ", "name": "Apologies", "attr": ["Three Days Grace"], "multi": 4, "date": "2025-06-19"}
 				, {"id": "A8kmTrzRCvo", "name": "Fallen Angel", "attr": ["Three Days Grace"], "date": "2019-09-19"}
 				, {"id": "1o_XXfAKqQY", "name": "Infrared", "attr": ["Three Days Grace"], "date": "2021-03-23"}
+				, {"id": "OK7uRKnlzmk", "name": "Mayday", "attr": ["Three Days Grace"], "tags": ["Perfect"], "date": "2026-11-21"}
 				, {"id": "Leo34vcAhlc", "name": "Never Too Late", "attr": ["Three Days Grace"], "date": "2021-03-18"}
 				, {"id": "EhtAA23d7qA", "name": "Right Left Wrong", "attr": ["Three Days Grace"], "tags": ["Druk"], "date": "2018-09-13"}
 				, {"id": "xxV_PK5Tb8Q", "name": "Time Of Dying", "attr": ["Three Days Grace"], "tags": ["Perfect"], "date": "2026-09-25"}
@@ -942,6 +943,7 @@
 				, {"id": "E09-n3KpQGo", "name": "Rise", "attr": ["Something Clever"], "date": "2017-12-09"}
 				, {"id": "EtAf0gLH_pc", "name": "Victorias Secret", "attr": ["Sonata Arctica"], "date": "2018-06-19"}
 				, {"id": "qLYuNQ_4504", "name": "New Disease", "attr": ["Spineshank"], "tags": ["Perfect"], "multi": 3, "date": "2022-12-22"}
+				, {"id": "FeIQHDzC14w", "name": "Mudshovel", "attr": ["Staind"], "tags": ["Perfect"], "multi": 2, "date": "2026-11-21"}
 				, {"id": "LiderBkngyI", "name": "dumb", "attr": ["Stand Atlantic ft. Tom The Mail Man"], "multi": 2, "date": "2025-03-22"}
 				, {"id": "eqJUQ5IK1iI", "name": "deathwish", "attr": ["Stand Atlantic", "nothing", "nowhere"], "date": "2021-05-12"}
 				, {"id": "P_VJh5dl5HQ", "name": "Skinnyman", "attr": ["Staticx"], "tags": ["Perfect"], "date": "2024-02-29"}
@@ -1075,6 +1077,7 @@
 				, {"id": "B7fzLbR03Nk", "name": "Coffee's For Closers", "attr": ["Fall Out Boy"], "date": "2018-08-21"}
 				, {"id": "9p5X8KLJ1Nk", "name": "Dance, Dance", "attr": ["Fall Out Boy"], "date": "2018-03-31"}
 				, {"id": "o5i4CHQc1qI", "name": "Disloyal Order Of Water Buffaloes", "attr": ["Fall Out Boy"], "tags": ["Perfect"], "date": "2019-05-18"}
+				, {"id": "7_trXhH5SLU", "name": "Hold Me Like A Grudge", "attr": ["Fall Out Boy"], "tags": ["Perfect"], "multi": 2, "date": "2026-11-21"}
 				, {"id": "jeXRRV4423c", "name": "Immortals", "attr": ["Fall Out Boy"], "tags": ["Perfect"], "date": "2019-05-25"}
 				, {"id": "zneqVCloIUM", "name": "Irresistible", "attr": ["Fall Out Boy"], "tags": ["Perfect"], "date": "2018-11-08"}
 				, {"id": "C0ZDDDavfXM", "name": "Lake Effect Kid", "attr": ["Fall Out Boy"], "date": "2018-09-23"}
@@ -1263,6 +1266,7 @@
 			"dbName":"PopRock",
 			"songs":[
 				{"id": "nW1ChERvScQ", "name": "Girls Like You", "attr": ["Maroon 5"], "date": "2018-07-17"}
+				, {"id": "MXb8oVdwyb4", "name": "Maps", "attr": ["Maroon 5"], "tags": ["Perfect"], "multi": 4, "date": "2026-11-21"}
 				, {"id": "3wiISUaJCTE", "name": "Payphone", "attr": ["Maroon 5"], "multi": 3, "date": "2025-05-17"}
 				, {"id": "AJktJhlaMvg", "name": "Shiver", "attr": ["Maroon 5"], "date": "2018-02-10"}
 				, {"id": "PVek0xTo4Oo", "name": "This Love", "attr": ["Maroon 5"], "tags": ["Perfect"], "date": "2022-08-25"}
@@ -5767,6 +5771,7 @@
 				, {"id": "dvjxea_1DAk", "name": "\u3075\u3089\u3044\u3093\u3050\u3046\u3043\u3063\u3061 opening", "attr": ["\u30b7\u30e3\u30f3\u30e9\u30f3\u30e9\u30f3 feat.96\u732b"], "date": "2017-12-09"}
 				, {"id": "nyl7d4xE9w8", "name": "\u661f\u9593\u98db\u884c", "attr": ["\u30de\u30af\u30ed\u30b9FRONTIER"], "date": "2019-04-11"}
 				, {"id": "1YuKe9RCHYE", "name": "\u611b\u3088\u6d88\u3048\u306a\u3044\u3067", "attr": ["\u57ce\u5e02\u7375\u4eba/City Hunter opening"], "date": "2017-08-25"}
+				, {"id": "-_z2kLTLXkE", "name": "B\u306e\u30ea\u30d9\u30f3\u30b8/B\u2019s Revenge", "attr": ["\u63a8\u3057\u306e\u5b50/Oshi no Ko"], "tags": ["Perfect"], "date": "2026-11-21"}
 				, {"id": "f-vxdlx-BXE", "name": "\u300c\u56de\u30ec! \u96ea\u6708\u82b1\u300d", "attr": ["\u6a5f\u5de7\u5c11\u5973\u306f\u50b7\u3064\u304b\u306a\u3044 ending"], "date": "2021-11-20"}
 				, {"id": "C9MdPwUCNPA", "name": "\u6211\u7ba1\u4f60\u3010\u7d66\u4f60\u7206\u70b8\u7684\u611f\u89ba\uff01\u3011", "attr": ["\u767d\u6b62"], "date": "2017-09-28"}
 				, {"id": "BgxyV-_WXN8", "name": "Kimetsu no Yaiba opening", "attr": ["\u7d05\u84ee\u83ef by LiSA"], "date": "2019-08-27"}
