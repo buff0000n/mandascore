@@ -898,6 +898,7 @@
 				, {"id": "srwtjcqThck", "name": "Route 666", "attr": ["L'Arc-en-Ciel"], "tags": ["Druk"], "date": "2024-02-14"}
 				, {"id": "-oCIV8GU3DM", "name": "Molotov", "attr": ["Lagunes Metales"], "date": "2018-03-06"}
 				, {"id": "4_CPBI4Q0gU", "name": "Hard Rock Hallelujah", "attr": ["Lordi"], "date": "2018-09-13"}
+				, {"id": "Xj-kAX5JPzs", "name": "Killing Strangers", "attr": ["Marilyn Manson"], "tags": ["Perfect"], "date": "2026-12-23"}
 				, {"id": "t1ToQ6dPtZI", "name": "The Beautiful People", "attr": ["Marilyn Manson"], "date": "2017-12-07"}
 				, {"id": "MYTGEkFNmZw", "name": "Headbangers Ballroom", "attr": ["Masterplan"], "date": "2025-11-13"}
 				, {"id": "k3o_YYvCGO8", "name": "Freezing Moon", "attr": ["Mayhem"], "tags": ["Druk"], "date": "2021-10-30"}
@@ -956,6 +957,7 @@
 				, {"id": "1-Z2wiNhX88", "name": "Image Of The Invisible", "attr": ["Thrice"], "tags": ["Perfect"], "date": "2017-11-02"}
 				, {"id": "CqpGxUW3TOU", "name": "Elegia", "attr": ["Timo Rautiainen & Trio Niskalaukaus"], "date": "2018-01-13"}
 				, {"id": "xacHWi-BVlc", "name": "Surupuku", "attr": ["Timo Rautiainen & Trio Niskalaukaus"], "tags": ["Druk"], "date": "2017-06-03"}
+				, {"id": "W9YV1fto0Os", "name": "Over And Out", "attr": ["Twelve Foot Ninja ft. Tatiana Shmayluk"], "date": "2026-12-23"}
 				, {"id": "H3tqbeX_Hd0", "name": "I Don't Wanna Be Me", "attr": ["Type O Negative"], "tags": ["Perfect"], "multi": 2, "date": "2025-09-20"}
 				, {"id": "llCYhCYjN-Y", "name": "Hail to the Hammer", "attr": ["T\u00fdr"], "tags": ["Perfect"], "date": "2019-06-15"}
 				, {"id": "8IVeqlQWUtw", "name": "Golgotha", "attr": ["W.A.S.P"], "date": "2018-08-14"}
@@ -1621,6 +1623,7 @@
 				, {"id": "eF456PxkSQc", "name": "Radical Businessman", "attr": ["Japanther ft. Spank Rock"], "multi": 2, "date": "2020-09-19"}
 				, {"id": "C22Sx4y-_8w", "name": "Play", "attr": ["Jax Jones", "Years & Years"], "date": "2019-08-03"}
 				, {"id": "c8Vgd7qv1yc", "name": "I Hate You", "attr": ["Jim Josef x Riell"], "date": "2021-05-01"}
+				, {"id": "gcWqbgUgKLk", "name": "Love Me Again", "attr": ["John Newman"], "tags": ["Perfect"], "multi": 3, "date": "2026-12-05"}
 				, {"id": "Vpi-0KJIM5w", "name": "Doubt", "attr": ["Joywave"], "tags": ["Perfect"], "date": "2018-08-11"}
 				, {"id": "Tl00m6rK9C8", "name": "All Of The Time", "attr": ["Jungle"], "date": "2022-07-21"}
 				, {"id": "6t7mr-hCNaw", "name": "Busy Earnin'", "attr": ["Jungle"], "tags": ["Perfect"], "date": "2017-12-19"}
@@ -1808,6 +1811,7 @@
 				, {"id": "ehaoArUyxFk", "name": "Softcore", "attr": ["The Neighbourhood"], "date": "2024-02-08"}
 				, {"id": "jr_jQR5T2Ns", "name": "Sweater Weather", "attr": ["The Neighbourhood"], "date": "2021-03-06"}
 				, {"id": "9-6UyvSh5w0", "name": "The Beach", "attr": ["The Neighbourhood"], "multi": 3, "date": "2024-03-23"}
+				, {"id": "Se79k7i39D8", "name": "Wallow", "attr": ["The North"], "date": "2026-12-23"}
 				, {"id": "eTd1F_q2HYE", "name": "Nothingtown", "attr": ["The Offspring"], "tags": ["Perfect"], "date": "2023-08-10"}
 				, {"id": "VzP22D5CWeY", "name": "You're Gonna Go Far, Kid", "attr": ["The Offspring"], "tags": ["Perfect"], "multi": 2, "date": "2019-01-29"}
 				, {"id": "c42By3q_UB8", "name": "We Are Kings", "attr": ["The Painted Pianos"], "date": "2017-08-17"}
@@ -1881,6 +1885,14 @@
 				, {"id": "h6mgmQO4Zqk", "name": "yes, and?", "attr": ["Ariana Grande"], "tags": ["Perfect"], "date": "2024-03-07"}
 			]
 		},
+		"Ava Max":{
+			"dbName":"Pop",
+			"songs":[
+				{"id": "Qxe5D4MyevA", "name": "Belladonna", "attr": ["Ava Max"], "tags": ["Perfect"], "date": "2021-03-16"}
+				, {"id": "OyHDnZo7BA0", "name": "My Head & My Heart", "attr": ["Ava Max"], "date": "2026-12-23"}
+				, {"id": "rTPAWI577FU", "name": "Sweet But Psycho", "attr": ["Ava Max"], "tags": ["Gamma"], "date": "2018-11-06"}
+			]
+		},
 		"Beiber":{
 			"dbName":"Pop",
 			"songs":[
@@ -1933,6 +1945,7 @@
 			"dbName":"Pop",
 			"songs":[
 				{"id": "-4_JBsc3vnQ", "name": "1999", "attr": ["Charli xcx"], "multi": 2, "date": "2025-11-23"}
+				, {"id": "N037-xdbPj0", "name": "Boom Clap", "attr": ["Charli XCX"], "date": "2026-12-23"}
 				, {"id": "jR-58axeZog", "name": "Break The Rules", "attr": ["Charli XCX"], "tags": ["Perfect"], "date": "2020-04-04"}
 				, {"id": "zW1pDUT555o", "name": "Delicious", "attr": ["Charli XCX ft. Tommy Cash"], "tags": ["Perfect"], "date": "2025-02-15"}
 			]
@@ -2203,8 +2216,6 @@
 				, {"id": "ljRS6_iic18", "name": "Childhood Dreams", "attr": ["ARY"], "date": "2022-08-18"}
 				, {"id": "hSSSygqMk04", "name": "On A Roll", "attr": ["Ashley O"], "date": "2019-07-18"}
 				, {"id": "Nadbe-23tzo", "name": "My Heart Beats Like a Drum", "attr": ["ATC"], "date": "2023-09-08"}
-				, {"id": "Qxe5D4MyevA", "name": "Belladonna", "attr": ["Ava Max"], "tags": ["Perfect"], "date": "2021-03-16"}
-				, {"id": "rTPAWI577FU", "name": "Sweet But Psycho", "attr": ["Ava Max"], "tags": ["Gamma"], "date": "2018-11-06"}
 				, {"id": "eJQ9ZLRDGhU", "name": "I Want It That Way", "attr": ["Backstreet Boys"], "date": "2018-07-17"}
 				, {"id": "3MUutWFnoHw", "name": "Larger Than Life", "attr": ["Backstreet Boys"], "tags": ["Perfect", "Delta"], "date": "2021-08-24"}
 				, {"id": "mkocZat5M-0", "name": "S.L.U.T", "attr": ["Bea Miller"], "date": "2018-09-25"}
@@ -2252,6 +2263,7 @@
 				, {"id": "fw8tN0cQ3DI", "name": "Rabbit Hole", "attr": ["Natalia Kills"], "date": "2018-10-16"}
 				, {"id": "KbnMABorg6I", "name": "Bye Bye Bye", "attr": ["NSync"], "multi": 2, "date": "2024-08-15"}
 				, {"id": "9n6rbCZ9MAY", "name": "Better Place", "attr": ["NSYNC", "Trolls Band Together"], "tags": ["Perfect"], "multi": 2, "date": "2024-02-23"}
+				, {"id": "Or2GQ7IHQyE", "name": "Oslo In The Summertime", "attr": ["of Montreal"], "date": "2026-12-23"}
 				, {"id": "KfOTU9LhRIc", "name": "good 4 u", "attr": ["Olivia Rodrigo"], "date": "2024-05-23"}
 				, {"id": "uvHFJM5B7eI", "name": "No Te Enamores", "attr": ["Paloma Mami"], "date": "2019-08-22"}
 				, {"id": "AdUVWXXMJdY", "name": "Bailando", "attr": ["Paradiso ft. Maria Garcia & DJ Patrick Samoy"], "date": "2021-05-29"}
@@ -2337,6 +2349,7 @@
 				, {"id": "s5JrG2l4hHk", "name": "Captain and Cruise Ships", "attr": ["Owl City"], "tags": ["Perfect"], "date": "2018-09-02"}
 				, {"id": "HoIE52Xj_ro", "name": "Hot Air Balloon", "attr": ["Owl City"], "multi": 3, "date": "2024-10-03"}
 				, {"id": "yPRBItWyjlo", "name": "I'll Meet You There", "attr": ["Owl City"], "date": "2017-04-16"}
+				, {"id": "5A_x7xSgktg", "name": "Lucid Dream", "attr": ["Owl City"], "tags": ["Perfect"], "multi": 2, "date": "2026-12-23"}
 				, {"id": "9u6Ux3OLURQ", "name": "Metropolis", "attr": ["Owl City"], "tags": ["Plogg"], "date": "2017-10-26"}
 				, {"id": "UEssDe79H2k", "name": "Shooting Star", "attr": ["Owl City"], "date": "2017-04-16"}
 				, {"id": "205Izz46qZ8", "name": "The Saltwater Room", "attr": ["Owl City"], "date": "2018-11-08"}
@@ -3613,6 +3626,7 @@
 				, {"id": "XoJURskTQm8", "name": "Rafovers Fantasy", "attr": ["Tune Up"], "date": "2018-08-14"}
 				, {"id": "5BcCPcb7ccQ", "name": "Russian Roulette", "attr": ["Tungevaag", "Raaban", "Charlie Who?"], "tags": ["Perfect"], "date": "2020-12-12"}
 				, {"id": "7ArYqCWZ77Y", "name": "Normal No More", "attr": ["TYSM"], "tags": ["Perfect"], "multi": 2, "date": "2025-08-30"}
+				, {"id": "ME25N8amSaw", "name": "Do It", "attr": ["Underscores"], "date": "2026-12-23"}
 				, {"id": "Nbai26S5X_w", "name": "Beautiful Light", "attr": ["Uppermost"], "date": "2018-04-14"}
 				, {"id": "h51g97gKYOw", "name": "Extra Mode", "attr": ["USAO"], "date": "2018-04-24"}
 				, {"id": "em_vyMr3J9Y", "name": "Moving Strong", "attr": ["Uygar Guzgun"], "date": "2021-05-18"}
@@ -3734,6 +3748,7 @@
 				{"id": "IRpNscnlRJ4", "name": "Nightmare", "attr": ["Ace Combat 8 Wings of Theve"], "tags": ["Perfect"], "date": "2026-11-07"}
 				, {"id": "NdhVdC3HfAM", "name": "Fire Youngman", "attr": ["Ace Combat"], "date": "2024-02-29"}
 				, {"id": "JMUrhbMX3G4", "name": "Alect Squadron, Armada, Operation X", "attr": ["Ace Combat X"], "date": "2017-12-16"}
+				, {"id": "6JQ5qLi4e6Q", "name": "Hortus Regis Alti", "attr": ["Ace Conbat 8: Wings of Theve"], "multi": 2, "date": "2026-12-05"}
 			]
 		},
 		"Arknights":{
@@ -4039,6 +4054,7 @@
 				, {"id": "CxfnPMBiiX8", "name": "Artificial Shangri-La", "attr": ["Goddess of Victory: Nikke"], "date": "2024-02-01"}
 				, {"id": "ABqynRwu5-Q", "name": "Crystal Chamber Boss / We're Never Giving Up", "attr": ["Goddess of Victory: Nikke"], "date": "2024-10-10"}
 				, {"id": "i-ddY8FFEWU", "name": "You've Always Got Me", "attr": ["Goddess of Victory: Nikke", "LEVEL NINE", "Cosmograph"], "date": "2024-03-15"}
+				, {"id": "eR8go35laQk", "name": "Maria-n: Call My Name, Again", "attr": ["Goddess of Victory: Nikke"], "date": "2026-12-23"}
 				, {"id": "JmzsMrVj3qI", "name": "Red Ashe theme song", "attr": ["Goddess of Victory: Nikke"], "date": "2026-01-29"}
 				, {"id": "ucEXXbTkDGg", "name": "Stronghold Land Eater", "attr": ["Goddess of Victory: NIkke"], "tags": ["Perfect"], "date": "2024-10-10"}
 				, {"id": "f1eZisq3Ycw", "name": "The Wings Of Victory", "attr": ["Goddess of Victory: Nikke"], "multi": 2, "date": "2025-01-16"}
@@ -4053,6 +4069,7 @@
 				, {"id": "2oJWaCN05MI", "name": "No Happy Endings", "attr": ["Grand Theft Auto V"], "date": "2023-07-27"}
 				, {"id": "vvWFsAMDbeM", "name": "Arena War Theme", "attr": ["GTA Online"], "tags": ["Perfect"], "date": "2019-08-10"}
 				, {"id": "Hm9d6Is18rA", "name": "Take a Joyride", "attr": ["GTA Online: Car Steal"], "date": "2022-07-29"}
+				, {"id": "TfHQg_8TWnw", "name": "Inner Light", "attr": ["GTA VI", "Elderbook & Bob Moses"], "tags": ["Perfect"], "multi": 3, "date": "2026-12-05"}
 			]
 		},
 		"Guild Wars":{
@@ -6559,6 +6576,7 @@
 				, {"id": "RbiL8BkCwtQ", "name": "Killin' It Girl", "attr": ["j-Hope ft. GloRilla"], "tags": ["Perfect"], "date": "2025-07-11"}
 				, {"id": "ai2I7kF33_s", "name": "Jolly Jolly", "attr": ["JiLL-Decoy association"], "date": "2021-11-13"}
 				, {"id": "eGQ7XB9nIeE", "name": "Fighter", "attr": ["Kana-Boon"], "date": "2021-03-09"}
+				, {"id": "AXZ2mt29DWM", "name": "Dress Down", "attr": ["Kaoru Akimoto"], "date": "2026-12-23"}
 				, {"id": "P4umocn2TMw", "name": "Aizo", "attr": ["King Gnu"], "date": "2026-04-18"}
 				, {"id": "w_QX-gpWF1w", "name": "\u98db\u884c\u8247", "attr": ["King Gnu"], "date": "2019-08-29"}
 				, {"id": "aAdm4IIM7vY", "name": "Life Hates Us Now", "attr": ["Mafumafu"], "tags": ["Perfect"], "date": "2024-04-19"}
@@ -6695,6 +6713,7 @@
 				, {"id": "LEA5DOYqvD4", "name": "Black&White", "attr": ["Masa", "Lui", "GUMI"], "date": "2020-12-05"}
 				, {"id": "qlUro5uSz2s", "name": "Just Be Friends", "attr": ["Megurine Luka", "Dixie Flatline"], "date": "2018-05-26"}
 				, {"id": "chOV5bTDX0A", "name": "Blackjack/\u30d6\u30e9\u30c3\u30af\u30b8\u30e3\u30c3\u30af", "attr": ["Megurine Luka/\u5de1\u97f3\u30eb\u30ab", "Project DIVA"], "date": "2018-03-20"}
+				, {"id": "6iZ7wnckdnw", "name": "Feedback", "attr": ["MonochroMenace and isodore. ft. Megurine Luka"], "date": "2026-12-23"}
 				, {"id": "L2DSFVakokw", "name": "Re-Education", "attr": ["Neru", "Kagamine Ren", "Kagamine Len"], "date": "2020-01-18"}
 				, {"id": "MsEDFvEG3yY", "name": "Wozwald", "attr": ["Nira Kajitsu"], "date": "2019-09-05"}
 				, {"id": "CWTSKIS6NkU", "name": "Apple dot com/\u30a2\u30c3\u30d7\u30eb\u30c9\u30c3\u30c8\u30b3\u30e0", "attr": ["PinocchioP/\u30d4\u30ce\u30ad\u30aa\u30d4\u30fc"], "tags": ["Perfect"], "date": "2018-02-24"}
@@ -7058,6 +7077,7 @@
 				, {"id": "FtrI4LwxFjg", "name": "Up On The Housetop", "attr": ["Benjamin Hanby"], "date": "2017-11-25"}
 				, {"id": "5HNt9O46qsg", "name": "Santa Claus is Comin' To Town", "attr": ["Bruce Springsteen"], "date": "2017-11-24"}
 				, {"id": "PeDq1Cj2Rk4", "name": "Yule Shoot Your Eye Out", "attr": ["Fall Out Boy"], "multi": 2, "date": "2026-01-10"}
+				, {"id": "feifzogCyrM", "name": "Silent Night", "attr": ["Franz Gruber", "Joseph Mohr"], "date": "2026-12-23"}
 				, {"id": "xF5peID-UAQ", "name": "In The Bleak Midwinter", "attr": ["Gustav Holst"], "tags": ["Adau"], "date": "2018-12-20"}
 				, {"id": "Pf0_eJI1LzM", "name": "Angels We Have Heard On High", "attr": ["James Chadwick"], "date": "2017-11-25"}
 				, {"id": "j8mkvoAmk90", "name": "Jingle Bells", "attr": ["James Lord Pierpont"], "tags": ["Beta"], "date": "2017-11-24"}
@@ -7177,6 +7197,7 @@
 				, {"id": "5zT2xYd19Gc", "name": "Modern Crusaders", "attr": ["Enigma"], "date": "2019-04-16"}
 				, {"id": "K1H00O5oF7I", "name": "Echoes In Rain", "attr": ["Enya"], "date": "2018-09-09"}
 				, {"id": "mDOBzu7fN_4", "name": "Ameno", "attr": ["ERA"], "tags": ["Perfect"], "date": "2017-12-12"}
+				, {"id": "cZQsUZNRVWM", "name": "Selby Wall", "attr": ["Ethel Cain"], "tags": ["Perfect"], "date": "2026-12-23"}
 				, {"id": "4wWxv3_iaZI", "name": "Spirit Away", "attr": ["Euchaeta"], "date": "2018-03-15"}
 				, {"id": "6nHXp_NBj5Y", "name": "help_urself", "attr": ["Ezekiel"], "date": "2021-04-24"}
 				, {"id": "3G8TXIrPupo", "name": "If I Had A Heart", "attr": ["Fever Ray"], "date": "2018-12-08"}
